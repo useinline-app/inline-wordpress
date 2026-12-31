@@ -1,0 +1,33 @@
+.inline-wr { --grape: #4f46e5; max-width: 720px; }
+.inline-wr h1 { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; font-weight: 700; }
+.inline-wr-card { box-sizing: border-box; margin: 0 0 20px; padding: 24px; border: 1px solid #e4e4ef; border-radius: 16px; background: #fff; }
+.inline-wr-card h2 { margin: 0; font-size: 17px; font-weight: 700; overflow-wrap: anywhere; }
+.inline-wr-card header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 20px; }
+.inline-wr-card header a { margin-left: auto; }
+.inline-wr a, .inline-wr .button-link { color: var(--grape); }
+.inline-wr legend, .inline-wr-card label[for] { display: block; margin-bottom: 8px; font-weight: 600; }
+.inline-wr-status { padding: 3px 10px; border-radius: 99px; background: #f0f0f5; color: #50506a; font-size: 12px; font-weight: 600; }
+.inline-wr-status.is-open, .inline-wr-status.is-lobby { background: #eceaff; color: #3f37c9; }
+.inline-wr-status.is-unknown { background: #fdecec; color: #a12525; }
+.inline-wr-way { padding: 5px 0; }
+/* What belongs to a way shows once that way is chosen. */
+.inline-wr-choice { display: none; margin: 8px 0 8px 25px; }
+.inline-wr-way:has(input[type="radio"]:checked) .inline-wr-choice { display: block; }
+.inline-wr input[type="text"], .inline-wr input[type="password"] { width: 100%; min-height: 40px; padding: 0 12px; border-color: #d5d5e3; border-radius: 10px; }
+.inline-wr legend { padding: 0; }
+.inline-wr input:is([type="radio"], [type="checkbox"]):checked { border-color: var(--grape); background-color: var(--grape); }
+.inline-wr input[type="radio"]:checked::before { background-color: #fff; }
+.inline-wr input:focus { border-color: var(--grape); box-shadow: 0 0 0 1px var(--grape); }
+.inline-wr-once { display: inline-block; margin-top: 16px; }
+.inline-wr-hint { margin: 6px 0 0; color: #646478; }
+.inline-wr .button-primary { display: inline-flex; align-items: center; min-height: 38px; margin-top: 18px; padding: 0 18px; border-color: var(--grape); border-radius: 10px; background: var(--grape); }
+.inline-wr .button-primary:hover, .inline-wr .button-primary:focus { border-color: #3f37c9; background: #3f37c9; }
+.inline-wr .inline-wr-disconnect { margin-top: 18px; color: #646478; }
+.inline-wr-dialog { box-sizing: border-box; width: min(420px, calc(100vw - 32px)); padding: 24px; border: 0; border-radius: 16px; box-shadow: 0 24px 60px rgb(20 18 60 / 25%); }
+.inline-wr-dialog::backdrop { background: rgb(20 18 60 / 45%); }
+.inline-wr-dialog .button:not(.button-primary) { display: inline-flex; align-items: center; min-height: 38px; margin: 18px 0 0 6px; border-color: #d5d5e3; border-radius: 10px; color: inherit; background: none; }
+@media (max-width: 782px) {
+	.inline-wr input[type="text"], .inline-wr input[type="password"] { font-size: 16px; }
+	.inline-wr-card { padding: 20px; }
+	.inline-wr-choice { margin-left: 34px; }
+}
